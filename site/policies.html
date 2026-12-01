@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Policies | Shared Airspace UTM Consortium</title>
-<meta name="description" content="Plain-language summaries of the consortium's key policies: operational prioritization for life-safety missions, and DSS pooling for network robustness." />
+<meta name="description" content="Plain-language summaries of the consortium's key policies: operational prioritization for life-safety missions, DSS pooling for network robustness, and operational intent construction for efficient airspace use." />
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css" />
@@ -38,14 +38,14 @@
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a> / Policies</div>
     <h1>Policies, in plain language</h1>
-    <p>The consortium governs itself through agreed policies. Here are the two most important ones for newcomers, summarized, with links to the official text.</p>
+    <p>The consortium governs itself through agreed policies. Here are the three most important ones for newcomers, summarized, with links to the official text.</p>
   </div>
 </section>
 
 <!-- POLICY NAV -->
 <section class="section--tight" style="padding-top:36px">
   <div class="container">
-    <div class="grid grid-2">
+    <div class="grid grid-3">
       <a href="#prioritization" class="card hover reveal" style="color:inherit">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
         <h3>Operational Prioritization</h3>
@@ -56,6 +56,12 @@
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
         <h3>DSS Pooling &amp; Governance</h3>
         <p>How the shared discovery service stays robust, and who's responsible for it.</p>
+        <span class="card-link">Jump to section</span>
+      </a>
+      <a href="#oi-construction" class="card hover reveal" style="color:inherit">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
+        <h3>Operational Intent Construction</h3>
+        <p>How to build flight volumes that reserve only the airspace a flight needs.</p>
         <span class="card-link">Jump to section</span>
       </a>
     </div>
@@ -138,8 +144,39 @@
   </div>
 </section>
 
+<!-- OI CONSTRUCTION -->
+<section class="section" id="oi-construction">
+  <div class="container" style="max-width:880px">
+    <span class="eyebrow">Policy · Effective <span data-vtext="oiconstruction.effective">December 1, 2026</span></span>
+    <h2>Operational Intent Construction</h2>
+    <p class="lead">An operational intent (OI) is the set of 4D volumes that tells the network where and when a drone plans to fly. This policy defines acceptable practices for building one, so each flight reserves <strong>only the airspace it expects to use</strong>.</p>
+    <p>It applies to anyone who creates or processes OIs, whatever the use case. It draws on lessons learned about airspace efficiency during commercial and public safety operations, and it gives BVLOS operators who are new to consortium services a clear line between acceptable and unacceptable practices.</p>
+
+    <div class="grid grid-3" style="margin:24px 0">
+      <div class="card reveal"><h3 style="font-size:1.05rem">Book what you know</h3><p class="mb-0 muted">Book an OI only once the expected takeoff time, route, and area or destination are known. Pre-booking to assure airspace access is an unacceptable practice.</p></div>
+      <div class="card reveal"><h3 style="font-size:1.05rem">Size it accurately</h3><p class="mb-0 muted">Include only the volumes you expect to fly, with bounds and durations that reflect your system's real performance and the expected mission.</p></div>
+      <div class="card reveal"><h3 style="font-size:1.05rem">Release what you don't need</h3><p class="mb-0 muted">When possible, close or release OIs and volumes so the airspace becomes available to others.</p></div>
+    </div>
+
+    <h3>The essentials</h3>
+    <ul class="checklist">
+      <li><strong>One OI per flight.</strong> An OI should cover a single aircraft's flight. Successive or repeated flights each get their own OI, and a flight that lands for an indeterminate time needs a separate OI for the next mission segment.</li>
+      <li>Trajectory-based OIs should be segmented into multiple volumes, each lasting in proportion to the flight time expected inside it.</li>
+      <li>Horizontal and vertical bounds should accurately reflect the operator's total system error (TSE) in relation to the expected aggregate conformance rate. See <a href="https://www.astm.org/f3548-21.html">ASTM&nbsp;F3548-21</a>, Sec.&nbsp;4.3.</li>
+      <li>The total duration, from the start of the first volume to the end of the last, should reflect the expected mission profile.</li>
+      <li>When a conflict blocks a plan, the operator or provider should make a good-faith effort to find an alternate route.</li>
+      <li>OIs and volumes should not be created in a way that makes them function as an airspace constraint.</li>
+      <li>If the operator can't start a mission as planned, the OI or its volumes should be released. Volumes may also be released individually or in groups during or after a mission.</li>
+    </ul>
+    <p class="muted">The one-OI-per-flight statement isn't intended to apply to overlapping close-proximity operations by the same operator, as long as that operator has another mechanism to address UA-UA collision risk.</p>
+    <div class="note reveal" style="margin-top:18px"><strong>Update rate.</strong> A provider should not update the same OI more often than once every 30&nbsp;seconds. This could be enforced through DSS rate limiting.</div>
+    <p class="muted" style="margin-top:18px">Additional materials approved by the Operations and Technical Committees may specify metrics, bounding thresholds, or other quantitative criteria for some or all of these statements.</p>
+    <a class="btn btn-outline" data-vhref="oiconstruction.href" href="https://github.com/utmimplementationus/getstarted/blob/main/docs/operation_intent_construction_policy_v1.0.md" style="margin-top:8px">Read the full OI construction policy →</a>
+  </div>
+</section>
+
 <!-- CHANGING POLICY -->
-<section class="section">
+<section class="section section--alt">
   <div class="container" style="max-width:880px">
     <div class="card reveal" style="background:linear-gradient(135deg,var(--sky-soft),#fff)">
       <h3>Policies can change, by consensus</h3>

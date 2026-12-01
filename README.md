@@ -7,6 +7,7 @@ UAS Traffic Management (UTM) implementation in the US is the operationalization 
 **Onboarding guidance:** New service providers onboarding SCD capabilities should follow the [SCD onboarding steps](./onboarding.md). Existing service providers adding Network Remote ID should follow the separate [NRID onboarding guidance steps](./NRID_onboarding.md).
 
 ## Recent Updates
++ December 1, 2026: [Operational Intent Construction Policy](./docs/operation_intent_construction_policy_v1.0.md) v1.0 introduced.
 + September 24, 2026: Updated [SCD SDD 2.1.0](./docs/UA-UA_Strategic_Coordination_Service_Description_Document_V2.1.pdf) and [NRID SDD1.1.0](./docs/Network_Remote_Identification_Service_Description_Document_V1.1.pdf) published.
 + June 8, 2026: [Network Remote ID onboarding guidance](./NRID_onboarding.md) introduced.
 + May 21, 2026: [UTM Service Provider Data Sharing and Governance Agreement](./docs/USP_Agreement_05212026.pdf) Updated
@@ -35,6 +36,7 @@ UAS Traffic Management (UTM) implementation in the US is the operationalization 
 | Governance Agreement | May 21, 2026 | Active | [PDF](./docs/USP_Agreement_05212026.pdf) |
 | Operational Prioritization Policy | April 8, 2026 | Active | [Policy](./docs/prioritization-policy-04082026.md) |
 | DSS Pooling & Governance Policy | August 27, 2024 | Active | [Policy](./dss-pooling.md) |
+| Operational Intent Construction Policy | December 1, 2026 | Active | [Policy](./docs/operation_intent_construction_policy_v1.0.md) |
 | Initial Operationalization Report | March 2025 | Published | [PDF](./docs/Shared_Airspace_Report_v1_FINAL.pdf) |
 <!-- site-data:governance END -->
 
@@ -42,7 +44,7 @@ UAS Traffic Management (UTM) implementation in the US is the operationalization 
 
 ## About the Shared Airspace UTM Consortium
 
-As of January 2026, the consortium includes 17 service providers and operators using the USS Network to support UAS operations in several parts of the United States. In October 2025, [many members submitted joint comments](https://www.regulations.gov/comment/FAA-2025-1908-2544) in support of the consortium's activities in response to the Federal Aviation Administration's Notice of Proposed Rulemaking (NPRM) for Normalizing UAS Beyond Visual Line of Sight (BVLOS) Operations. In June 2025, Unmanned Airspace [covered the consortium's progress to date](https://www.unmannedairspace.info/uncategorized/one-year-on-assessing-challenges-and-achievements-of-the-us-utm-implementation-programme/). In March 2025, the Mid-Atlantic Aviation Partnership (MAAP) at Virginia Tech completed their [Initial Operationalization Report](./docs/Shared_Airspace_Report_v1_FINAL.pdf), which the Operations Committee approved and makes publicly available.
+As of December 2026, the consortium includes 26 service providers and operators using the USS Network to support UAS operations in several parts of the United States. In October 2025, [many members submitted joint comments](https://www.regulations.gov/comment/FAA-2025-1908-2544) in support of the consortium's activities in response to the Federal Aviation Administration's Notice of Proposed Rulemaking (NPRM) for Normalizing UAS Beyond Visual Line of Sight (BVLOS) Operations. In June 2025, Unmanned Airspace [covered the consortium's progress to date](https://www.unmannedairspace.info/uncategorized/one-year-on-assessing-challenges-and-achievements-of-the-us-utm-implementation-programme/). In March 2025, the Mid-Atlantic Aviation Partnership (MAAP) at Virginia Tech completed their [Initial Operationalization Report](./docs/Shared_Airspace_Report_v1_FINAL.pdf), which the Operations Committee approved and makes publicly available.
 
 Shared airspace is the digital coordination of intended UA flight paths with overlapping operators in support of FAA Order 8040.6A and complex operations. This implementation of shared airspace leverages the strategic conflict detection and aggregated conformance monitoring services (collectively identified as strategic coordination) defined in [ASTM F3548-21 Standard Specification for UAS Traffic Management (UTM) UAS Service Supplier (USS) Interoperability](https://www.astm.org/f3548-21.html). These services are expected to be accepted by the FAA per the [Near Term Approvals Process (NTAP)](https://www.faa.gov/uas/advanced_operations/traffic_management) and incorporate participation and feedback from the FAA and NASA. Participants include Service Providers and Operators with the need to reduce UA to UA risk and who have signed the agreement available on this page.
 

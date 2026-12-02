@@ -5,8 +5,9 @@ the technical governance repository (agreements, SDDs, traceability matrices, po
 into a clear, approachable experience for newcomers.
 
 > **Source of truth:** Content is summarized from the repository's
-> `README.md`, `onboarding.md`, `faqs.md`, `dss-pooling.md`, `NRID_onboarding.md`, and
-> `docs/prioritization-policy-04082026.md`. Official/authoritative text remains in those
+> `README.md`, `onboarding.md`, `faqs.md`, `dss-pooling.md`, `NRID_onboarding.md`,
+> `docs/prioritization-policy-04082026.md`, and
+> `docs/operation_intent_construction_policy_v1.0.md`. Official/authoritative text remains in those
 > source documents, which this site links to.
 
 ## Pages
@@ -16,7 +17,7 @@ into a clear, approachable experience for newcomers.
 | `index.html` | Landing — what shared airspace is, guiding principles, key stats, where to go next |
 | `about.html` | The consortium — origin story, members, governance committees, open-source approach |
 | `onboarding.html` | The journey — sign the agreement + the three gates, as a visual step-by-step timeline |
-| `policies.html` | Plain-language summaries of the Prioritization and DSS Pooling policies |
+| `policies.html` | Plain-language summaries of the Prioritization, DSS Pooling, and Operational Intent Construction policies |
 | `faqs.html` | Searchable, filterable FAQ accordion |
 | `resources.html` | Document library (links to the real PDFs/SDDs/templates) + an acronym glossary |
 
@@ -51,7 +52,7 @@ README at page load, parses those tables, and fills any element tagged with:
 
 Keys follow `service.doc.field`, e.g. `scd.sdd.version`, `nrid.reporting.href`,
 `scd.effective`, `scd.status`, `agreement.href`, `prioritization.effective`,
-`dss.effective`, `dss.href`, `report.href`. Service columns are mapped by header
+`dss.effective`, `dss.href`, `oiconstruction.effective`, `oiconstruction.href`, `report.href`. Service columns are mapped by header
 name (so new columns like `Effective`/`Status` become `scd.effective`/`scd.status`
 automatically); governance rows are read as `Document | Effective | Status | Link`.
 

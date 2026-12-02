@@ -11,7 +11,7 @@
  * Field keys (used in data-vtext / data-vhref):
  *   Services:    scd.sdd.version|href, scd.rtm.*, scd.reporting.*, scd.baseline, scd.status
  *                nrid.* (same shape)
- *   Governance:  agreement.href|effective|status, prioritization.*, dss.*, report.*
+ *   Governance:  agreement.href|effective|status, prioritization.*, dss.*, oiconstruction.*, report.*
  */
 (function () {
   "use strict";
@@ -85,6 +85,7 @@
       governanceagreement: "agreement",
       operationalprioritizationpolicy: "prioritization",
       dsspoolinggovernancepolicy: "dss",
+      operationalintentconstructionpolicy: "oiconstruction",
       initialoperationalizationreport: "report"
     };
     var gr = tableRows(sliceRegion(md, "governance"));
